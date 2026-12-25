@@ -4,10 +4,4 @@ products:
     title: Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW
     url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail
     pincode: "383315"
-
-  - id: hot-wheels-feline-lucky-24776070
-    title: Hot Wheels Feline Lucky 92/250 Toy Car
-    url: https://www.firstcry.com/hot-wheels/hot-wheels-feline-lucky-92-250-toy-car-gold-and-red-black/24776070/product-detail
-    pincode: "383315"
-
-delay_between_requests: 3
+delay_between_requests: 2
