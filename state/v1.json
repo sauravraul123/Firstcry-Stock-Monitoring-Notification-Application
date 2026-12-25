@@ -1,11 +1,15 @@
 {
-  "generation": 1,
+  "generation": 2,
   "schema_version": 1,
   "state": {
     "AY6E963F1hNLDp2Sjs8vwo6qOUu9uErusv8nWQyyLsV-nRvzE0xbcEa2_383315": {
       "delivery": {},
       "stock_status": "out_of_stock"
+    },
+    "hot-wheels-feline-lucky-24776070_383315": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-25T04:49:33.622913+00:00"
+  "updated_at": "2026-12-25T05:07:47.032279+00:00"
 }
