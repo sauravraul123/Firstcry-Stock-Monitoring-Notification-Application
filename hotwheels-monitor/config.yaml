@@ -1,3 +1,8 @@
 schema_version: 1
-products: []
+products:
+  - id: AY6E963F1hNLDp2Sjs8vwo6qOUu9uErusv8nWQyyLsV-nRvzE0xbcEa2
+    title: Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW
+    url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail?srsltid=AY6E963F1hNLDp2Sjs8vwo6qOUu9uErusv8nWQyyLsV-nRvzE0xbcEa2
+    pincode: "383315"
+
 delay_between_requests: 3
